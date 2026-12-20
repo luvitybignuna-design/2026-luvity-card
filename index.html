@@ -1,0 +1,1555 @@
+<!doctype html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#CDE9F7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B1730" media="(prefers-color-scheme: dark)">
+<title>2026 러비티 결산 카드</title>
+<meta name="description" content="2026 LUVITY CARD — 올해 크래비티와 보낸 1년을 한 장에 담아 X에 올려요. 카드 뒷면을 적으면 카드가 바로 완성되고 이미지로 저장할 수 있어요.">
+<meta property="og:title" content="2026 LUVITY CARD">
+<meta property="og:description" content="올해 크래비티와 보낸 1년을 한 장에 담아 X에 올려요 🩵">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gaegu:wght@700&family=Hahmlet:wght@700&family=Jua&display=swap">
+<style>
+/*
+  This page could be:
+  1) a midnight postbox counter — navy lacquer, brass slot, waiting mail
+  2) a snow globe on a sky-blue windowsill — glass dome, drifting snow
+  3) a vintage air-mail postcard album spread — cream paper, sky-blue stripes, navy ink, silver stars
+  It is #3: the user wants a 2026 CRAVITY year-end card on X in LUVITY sky blue.
+  Ground: a winter-sky wash (pale sky blue in light, night navy with silver stars in dark).
+  On it: the cream postcard preview taped down with sky gingham tape, and below it
+  the back of the postcard — a cream writing sheet whose ruled dashed lines carry
+  stamp-like chips and handwriting lines. Everything sits on that one axis.
+*/
+:root{
+  --navy:#2B466B;
+  --navy-soft:#385780;
+  --ink:#385780;
+  --on-sky:#1F3554;
+  --on-sky-soft:#223A59;
+  --paper:#F7F5F0;
+  --field:#FFFDF8;
+  --ruled:#C5D2DF;
+  --chip-bg:#F7F5F0;
+  --chip-line:#8CA8C4;
+  --chip-on-bg:#2B466B;
+  --chip-on-fg:#F7F5F0;
+  --badge-bg:#2B466B;
+  --badge-fg:#F7F5F0;
+  --placeholder:#4F6785;
+  --dock-bg:#2B466B;
+  --dock-text:#F7F5F0;
+  --dock-quiet:#C6D7E8;
+  --save-bg:#F7F5F0;
+  --save-fg:#2B466B;
+  --sky-hi:#A5BDD4;
+  --sky-mid:#99B3CC;
+  --sky-lo:#8CA8C4;
+  --shadow:0 18px 44px rgba(31,53,84,.28);
+  --focus-ring:rgba(56,87,128,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --navy:#F7F5F0;
+    --navy-soft:#C7D6E6;
+    --ink:#D2E0EE;
+    --on-sky:#F7F5F0;
+    --on-sky-soft:#D4E0EC;
+    --paper:#1D314E;
+    --field:#162742;
+    --ruled:#48688C;
+    --chip-bg:#2A4261;
+    --chip-line:#6E8FAF;
+    --chip-on-bg:#F7F5F0;
+    --chip-on-fg:#2B466B;
+    --badge-bg:#F7F5F0;
+    --badge-fg:#2B466B;
+    --placeholder:#A7BDD4;
+    --dock-bg:#152842;
+    --dock-text:#F7F5F0;
+    --dock-quiet:#BFD2E4;
+    --save-bg:#F7F5F0;
+    --save-fg:#2B466B;
+    --sky-hi:#172940;
+    --sky-mid:#203754;
+    --sky-lo:#2B4667;
+    --shadow:0 18px 44px rgba(4,14,30,.55);
+    --focus-ring:rgba(247,245,240,.32);
+  }
+}
+*,*::before,*::after{box-sizing:border-box;}
+html{-webkit-text-size-adjust:100%;}
+body{
+  margin:0;
+  min-height:100vh;
+  color:var(--navy);
+  font-family:Pretendard, system-ui, -apple-system, sans-serif;
+  word-break:keep-all;
+  overflow-wrap:break-word;
+  -webkit-tap-highlight-color:transparent;
+  background-color:var(--sky-mid);
+  background-image:linear-gradient(180deg, var(--sky-hi) 0%, var(--sky-mid) 48%, var(--sky-lo) 100%);
+  background-attachment:fixed;
+  padding-bottom:calc(132px + env(safe-area-inset-bottom));
+}
+body::before{
+  content:"";
+  position:fixed; inset:0; z-index:0; pointer-events:none;
+  background-image:
+    radial-gradient(circle at 9% 6%, rgba(255,255,255,.95) 0 1.7px, transparent 2.3px),
+    radial-gradient(circle at 27% 3%, rgba(255,255,255,.8) 0 1.2px, transparent 1.8px),
+    radial-gradient(circle at 64% 5%, rgba(255,255,255,.9) 0 1.5px, transparent 2.1px),
+    radial-gradient(circle at 88% 9%, rgba(255,255,255,.95) 0 1.9px, transparent 2.5px),
+    radial-gradient(circle at 17% 24%, rgba(255,255,255,.7) 0 1.2px, transparent 1.8px),
+    radial-gradient(circle at 78% 26%, rgba(255,255,255,.8) 0 1.4px, transparent 2px),
+    radial-gradient(circle at 95% 38%, rgba(255,255,255,.75) 0 1.3px, transparent 1.9px),
+    radial-gradient(circle at 4% 47%, rgba(255,255,255,.8) 0 1.5px, transparent 2.1px),
+    radial-gradient(circle at 52% 41%, rgba(255,255,255,.65) 0 1.2px, transparent 1.8px),
+    radial-gradient(circle at 86% 58%, rgba(255,255,255,.7) 0 1.3px, transparent 1.9px),
+    radial-gradient(circle at 12% 71%, rgba(255,255,255,.75) 0 1.4px, transparent 2px),
+    radial-gradient(circle at 70% 79%, rgba(255,255,255,.65) 0 1.2px, transparent 1.8px),
+    radial-gradient(circle at 94% 86%, rgba(255,255,255,.8) 0 1.5px, transparent 2.1px),
+    radial-gradient(circle at 31% 93%, rgba(255,255,255,.7) 0 1.3px, transparent 1.9px);
+  opacity:.85;
+}
+@media (prefers-color-scheme: dark){
+  body::before{opacity:.6;}
+}
+.wrap{position:relative; z-index:1;}
+
+/* ---------- header ---------- */
+.top{
+  padding:calc(20px + env(safe-area-inset-top)) 18px 6px;
+  text-align:center;
+  position:relative;
+}
+.title{
+  font-family:Jua, Pretendard, sans-serif;
+  font-weight:400;
+  font-size:clamp(30px, 8.6vw, 46px);
+  line-height:1.08;
+  letter-spacing:.01em;
+  color:var(--on-sky);
+  margin:0;
+  text-wrap:balance;
+}
+.lede{
+  margin:8px auto 0;
+  max-width:340px;
+  font-size:14px;
+  font-weight:600;
+  line-height:1.55;
+  color:var(--on-sky-soft);
+}
+.top::before,.top::after{
+  content:"";
+  position:absolute;
+  z-index:-1;
+  background:rgba(247,245,240,.88);
+  clip-path:polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+  filter:drop-shadow(0 3px 4px rgba(43,70,107,.18));
+  pointer-events:none;
+}
+.top::before{width:32px; height:32px; left:7%; top:18%; transform:rotate(-14deg);}
+.top::after{width:21px; height:21px; right:9%; bottom:4%; transform:rotate(18deg);}
+.top-spark{position:absolute; width:22px; height:22px; color:#F7F5F0; opacity:.95; pointer-events:none;}
+.top-spark.l{left:8%; top:34%;}
+.top-spark.r{right:8%; top:22%; width:16px; height:16px;}
+.top-spark svg{width:100%; height:100%; display:block;}
+@media (max-width: 350px){
+  .top-spark,.top::before,.top::after{display:none;}
+}
+
+/* ---------- postcard preview ---------- */
+.stage{
+  position:relative;
+  width:min(100% - 34px, 402px);
+  margin:16px auto 0;
+}
+.card-box{position:relative;}
+canvas#card{
+  display:block;
+  width:100%;
+  height:auto;
+  border-radius:16px;
+  background:#99B3CC;
+  box-shadow:var(--shadow);
+}
+.tape{
+  position:absolute;
+  z-index:2;
+  top:-12px; left:50%;
+  width:118px; height:26px;
+  transform:translateX(-50%) rotate(-2.5deg);
+  background:repeating-linear-gradient(90deg, rgba(140,168,196,.94) 0 9px, rgba(247,245,240,.94) 9px 18px);
+  box-shadow:0 2px 5px rgba(31,53,84,.22);
+  clip-path:polygon(0 0, 100% 0, 97% 25%, 100% 50%, 97% 75%, 100% 100%, 0 100%, 3% 75%, 0 50%, 3% 25%);
+  opacity:.95;
+  pointer-events:none;
+}
+.preview-note{
+  margin:11px 0 0;
+  text-align:center;
+  font-size:12.5px;
+  font-weight:600;
+  color:var(--on-sky-soft);
+  line-height:1.5;
+}
+
+/* ---------- writing sheet (back of the postcard) ---------- */
+.sheet{
+  width:min(100% - 20px, 560px);
+  margin:16px auto 0;
+  background:var(--paper);
+  color:var(--navy);
+  border-radius:22px;
+  padding:20px 16px 22px;
+  box-shadow:0 16px 40px rgba(31,53,84,.24);
+}
+.sheet-head{padding:0 4px 6px;}
+.sheet-title{
+  margin:0;
+  font-family:Hahmlet, Pretendard, serif;
+  font-weight:700;
+  font-size:20px;
+  line-height:1.4;
+  color:var(--navy);
+}
+.sheet-sub{
+  margin:4px 0 0;
+  font-size:12.5px;
+  font-weight:600;
+  line-height:1.55;
+  color:var(--navy-soft);
+}
+.field{padding:16px 2px 15px;}
+.field + .field{border-top:1.5px dashed var(--ruled);}
+.field-head{display:flex; align-items:center; gap:10px; margin-bottom:11px;}
+.num{
+  flex:0 0 auto;
+  width:28px; height:28px;
+  border-radius:50%;
+  display:grid; place-items:center;
+  background:var(--badge-bg);
+  color:var(--badge-fg);
+  font-size:13px;
+  font-weight:800;
+  font-variant-numeric:tabular-nums;
+  line-height:1;
+}
+.flabel{
+  margin:0;
+  font-size:16px;
+  font-weight:800;
+  line-height:1.4;
+  letter-spacing:-.01em;
+  color:var(--navy);
+}
+.sub{margin:0 0 12px;}
+.sub:last-child{margin-bottom:0;}
+.sub-label{
+  display:block;
+  margin:0 0 6px 2px;
+  font-size:13px;
+  font-weight:700;
+  line-height:1.4;
+  color:var(--ink);
+}
+.chips{display:flex; flex-wrap:wrap; gap:8px; margin:0 0 10px;}
+.chips:last-child{margin-bottom:0;}
+.chip{
+  appearance:none; -webkit-appearance:none;
+  min-height:44px;
+  padding:0 15px;
+  border-radius:999px;
+  border:1.5px dashed var(--chip-line);
+  background:var(--chip-bg);
+  color:var(--navy);
+  font-family:Pretendard, system-ui, sans-serif;
+  font-weight:700;
+  font-size:14.5px;
+  letter-spacing:-.01em;
+  line-height:1.2;
+  display:inline-flex; align-items:center; gap:5px;
+  cursor:pointer;
+  transition:transform .12s ease-out, background-color .15s ease-out, border-color .15s ease-out;
+}
+.chip:active{transform:scale(.96);}
+.chip.on{
+  background:var(--chip-on-bg);
+  color:var(--chip-on-fg);
+  border-style:solid;
+  border-color:#2B466B;
+  box-shadow:0 2px 0 rgba(43,70,107,.22);
+}
+.chip.on::before{content:"★"; font-size:11px; line-height:1; transform:translateY(-.5px);}
+.hand{
+  appearance:none; -webkit-appearance:none;
+  display:block;
+  width:100%;
+  min-height:48px;
+  padding:8px 12px;
+  border:none;
+  border-bottom:2px dashed var(--ruled);
+  border-radius:12px 12px 4px 4px;
+  background:var(--field);
+  color:var(--navy);
+  font-family:Gaegu, Pretendard, system-ui, sans-serif;
+  font-weight:700;
+  font-size:21px;
+  line-height:1.35;
+  letter-spacing:0;
+  transition:box-shadow .15s ease-out, border-color .15s ease-out;
+}
+.hand::placeholder{
+  color:var(--placeholder);
+  font-family:Pretendard, system-ui, sans-serif;
+  font-weight:500;
+  font-size:14px;
+  opacity:1;
+}
+.hand:focus{
+  outline:none;
+  border-bottom-style:solid;
+  border-bottom-color:var(--ink);
+  box-shadow:0 0 0 2px var(--focus-ring);
+}
+.hand:disabled{opacity:.42;}
+.hint{
+  margin:9px 2px 0;
+  font-size:12.5px;
+  font-weight:600;
+  line-height:1.55;
+  color:var(--navy-soft);
+}
+.hint b{color:var(--navy); font-weight:800;}
+
+/* ---------- mini quiz (02 덕질 유형) ---------- */
+.quiz{
+  margin:0 0 4px;
+  padding:14px 12px 12px;
+  border-radius:16px;
+  background:var(--field);
+  border:1.5px dashed var(--ruled);
+}
+.quiz-title{
+  margin:0;
+  font-size:15px;
+  font-weight:800;
+  line-height:1.4;
+  letter-spacing:-.01em;
+  color:var(--navy);
+}
+.quiz-sub{
+  margin:4px 0 0;
+  font-size:12.5px;
+  font-weight:600;
+  line-height:1.55;
+  color:var(--navy-soft);
+}
+.quiz-sub b{color:var(--navy); font-weight:800;}
+.quiz-q{margin:12px 0 0;}
+.q-label{
+  margin:0 0 7px;
+  display:flex;
+  align-items:center;
+  gap:7px;
+  font-size:14px;
+  font-weight:800;
+  line-height:1.4;
+  color:var(--navy);
+}
+.q-tag{
+  flex:0 0 auto;
+  padding:1px 7px 2px;
+  border-radius:7px;
+  background:var(--badge-bg);
+  color:var(--badge-fg);
+  font-size:11.5px;
+  font-weight:800;
+  letter-spacing:.02em;
+  line-height:1.5;
+  font-variant-numeric:tabular-nums;
+}
+.quiz-q .chips{gap:7px; margin:0;}
+.quiz-chip{
+  padding:0 13px;
+  min-height:44px;
+  font-size:13.5px;
+  line-height:1.25;
+  text-align:left;
+  white-space:normal;
+}
+.quiz-result{
+  margin:14px 0 0;
+  padding:11px 12px 12px;
+  border-radius:14px;
+  background:var(--chip-bg);
+  border:1.5px dashed var(--ruled);
+}
+.qr-line{
+  margin:0;
+  font-size:14px;
+  font-weight:800;
+  line-height:1.5;
+  letter-spacing:-.01em;
+  color:var(--navy);
+}
+.qr-sub{
+  margin:4px 0 0;
+  font-size:13.5px;
+  font-weight:700;
+  line-height:1.45;
+  color:var(--navy-soft);
+}
+.qr-sub[hidden],.qr-apply[hidden]{display:none;}
+.qr-apply{
+  appearance:none; -webkit-appearance:none;
+  margin:10px 0 0;
+  min-height:44px;
+  padding:0 14px;
+  border-radius:999px;
+  border:1.5px dashed var(--chip-line);
+  background:var(--paper);
+  color:var(--navy);
+  font-family:Pretendard, system-ui, sans-serif;
+  font-size:13.5px;
+  font-weight:800;
+  line-height:1.25;
+  cursor:pointer;
+  transition:transform .12s ease-out;
+}
+.qr-apply:active{transform:scale(.96);}
+#field-type .sub{margin-top:14px;}
+
+/* ---------- bottom dock: live mini preview + save ---------- */
+.dock{
+  position:fixed;
+  z-index:10;
+  left:10px; right:10px;
+  bottom:calc(10px + env(safe-area-inset-bottom));
+  margin:0 auto;
+  max-width:560px;
+  background:var(--dock-bg);
+  color:var(--dock-text);
+  border-radius:22px;
+  padding:10px 12px;
+  box-shadow:0 12px 32px rgba(8,22,46,.4);
+}
+.dock-row{display:flex; align-items:center; gap:10px;}
+.mini-wrap{
+  appearance:none; -webkit-appearance:none;
+  flex:0 0 auto;
+  width:46px; height:58px;
+  padding:0;
+  border-radius:9px;
+  overflow:hidden;
+  border:2px solid rgba(255,247,231,.9);
+  background:#99B3CC;
+  cursor:pointer;
+  transition:transform .12s ease-out;
+}
+.mini-wrap:active{transform:scale(.94);}
+#mini{display:block; width:100%; height:100%;}
+.save{
+  appearance:none; -webkit-appearance:none;
+  flex:1 1 auto;
+  min-width:0;
+  min-height:54px;
+  padding:0 10px;
+  border:none;
+  border-radius:16px;
+  background:var(--save-bg);
+  color:var(--save-fg);
+  font-family:Jua, Pretendard, sans-serif;
+  font-weight:400;
+  font-size:clamp(16px, 4.9vw, 19px);
+  line-height:1.2;
+  letter-spacing:.01em;
+  display:flex; align-items:center; justify-content:center; gap:6px;
+  white-space:nowrap;
+  cursor:pointer;
+  transition:transform .12s ease-out, filter .15s ease-out;
+}
+.save:active{transform:scale(.97); filter:brightness(.95);}
+.status{
+  margin:0;
+  max-height:0;
+  opacity:0;
+  overflow:hidden;
+  font-size:12.5px;
+  font-weight:600;
+  line-height:1.5;
+  color:var(--dock-quiet);
+  text-align:center;
+  transition:opacity .2s ease-out, max-height .2s ease-out, margin .2s ease-out;
+}
+.status.show{max-height:90px; opacity:1; margin:0 4px 8px;}
+
+/* ---------- wide layout ---------- */
+@media (min-width: 880px){
+  .wrap{
+    max-width:1060px;
+    margin:0 auto;
+    padding:0 22px;
+    display:grid;
+    grid-template-columns:minmax(0, 440px) minmax(0, 560px);
+    gap:28px;
+    align-items:start;
+    justify-content:center;
+  }
+  .top{grid-column:1 / -1; padding-top:34px; padding-bottom:10px;}
+  .stage{position:sticky; top:22px; margin:0; width:100%;}
+  .sheet{margin:0; width:100%;}
+}
+@media (prefers-reduced-motion: reduce){
+  *{transition-duration:.01ms !important;}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <span class="top-spark l" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c1.3 6.8 4.8 10.5 12 12-7.2 1.5-10.7 5.2-12 12-1.3-6.8-4.8-10.5-12-12C7.2 10.5 10.7 6.8 12 0z"/></svg>
+    </span>
+    <span class="top-spark r" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c1.3 6.8 4.8 10.5 12 12-7.2 1.5-10.7 5.2-12 12-1.3-6.8-4.8-10.5-12-12C7.2 10.5 10.7 6.8 12 0z"/></svg>
+    </span>
+    <h1 class="title">2026 LUVITY CARD</h1>
+    <p class="lede">올해 크래비티와 보낸 1년을 한 장에 담아 X에 올려요 🩵</p>
+  </header>
+
+  <section class="stage" aria-label="카드 미리보기">
+    <div class="card-box">
+      <span class="tape" aria-hidden="true"></span>
+      <canvas id="card" width="1080" height="1350" role="img" aria-label="2026 러비티 결산 카드 미리보기"></canvas>
+    </div>
+    <p class="preview-note">아래에 적는 대로 이 카드가 바로 바뀌어요</p>
+  </section>
+
+  <main class="sheet">
+    <div class="sheet-head">
+      <h2 class="sheet-title">카드 뒷면에 적어보세요</h2>
+      <p class="sheet-sub">적은 내용은 이 기기에 자동으로 저장돼요. 나중에 다시 열어도 그대로예요.</p>
+    </div>
+
+    <!-- 01 닉네임 & 올해의 최애 -->
+    <section class="field" id="field-identity" aria-labelledby="lbl-01">
+      <div class="field-head">
+        <span class="num" aria-hidden="true">01</span>
+        <h3 class="flabel" id="lbl-01">닉네임 &amp; 올해의 최애</h3>
+      </div>
+      <div class="sub">
+        <label class="sub-label" for="f-nickname">닉네임</label>
+        <input class="hand" id="f-nickname" data-key="nickname" type="text" maxlength="18" inputmode="text" autocomplete="off" placeholder="닉네임을 적어주세요">
+      </div>
+      <div class="sub">
+        <span class="sub-label" id="lbl-fav">올해의 최애</span>
+        <div class="chips" role="group" aria-labelledby="lbl-fav">
+          <button type="button" class="chip" data-key="favorite" data-value="올팬" aria-pressed="false">올팬</button>
+          <button type="button" class="chip" data-key="favorite" data-value="세림" aria-pressed="false">세림</button>
+          <button type="button" class="chip" data-key="favorite" data-value="앨런" aria-pressed="false">앨런</button>
+          <button type="button" class="chip" data-key="favorite" data-value="정모" aria-pressed="false">정모</button>
+          <button type="button" class="chip" data-key="favorite" data-value="우빈" aria-pressed="false">우빈</button>
+          <button type="button" class="chip" data-key="favorite" data-value="원진" aria-pressed="false">원진</button>
+          <button type="button" class="chip" data-key="favorite" data-value="민희" aria-pressed="false">민희</button>
+          <button type="button" class="chip" data-key="favorite" data-value="형준" aria-pressed="false">형준</button>
+          <button type="button" class="chip" data-key="favorite" data-value="태영" aria-pressed="false">태영</button>
+          <button type="button" class="chip" data-key="favorite" data-value="성민" aria-pressed="false">성민</button>
+        </div>
+        <input class="hand" id="f-favorite" data-key="favorite" type="text" maxlength="60" inputmode="text" autocomplete="off" aria-label="올해의 최애 직접 쓰기" placeholder="직접 쓰기 — 예: 형준 &amp; 원진">
+        <p class="hint"><b>여러 명</b> 골라도 좋아요. <b>올팬</b>은 단독으로 선택돼요!</p>
+      </div>
+    </section>
+
+    <!-- 02 덕질 유형 + 3문항 미니 테스트 -->
+    <section class="field" id="field-type" aria-labelledby="lbl-02">
+      <div class="field-head">
+        <span class="num" aria-hidden="true">02</span>
+        <h3 class="flabel" id="lbl-02">2026 나의 덕질 유형</h3>
+      </div>
+
+      <div class="quiz" aria-labelledby="quiz-title">
+        <p class="quiz-title" id="quiz-title">🩵 3문항 덕질 유형 미니 테스트</p>
+        <p class="quiz-sub">세 질문에 답하면 <b>02 덕질 유형</b>과 <b>05 덕질 상장</b>이 저절로 완성돼요. 답은 누르는 순간 이 기기에 저장돼요.</p>
+
+        <div class="quiz-q" role="group" aria-labelledby="q1-label">
+          <p class="q-label" id="q1-label"><span class="q-tag">Q1</span> 떡밥이 뜨면 나는?</p>
+          <div class="chips">
+            <button type="button" class="chip quiz-chip" data-q="0" data-choice="0" aria-pressed="false">0.1초 만에 달려감</button>
+            <button type="button" class="chip quiz-chip" data-q="0" data-choice="1" aria-pressed="false">아껴뒀다 퇴근 후 힐링</button>
+            <button type="button" class="chip quiz-chip" data-q="0" data-choice="2" aria-pressed="false">일단 저장부터 100개</button>
+          </div>
+        </div>
+
+        <div class="quiz-q" role="group" aria-labelledby="q2-label">
+          <p class="q-label" id="q2-label"><span class="q-tag">Q2</span> 공연·이벤트 앞둔 나는?</p>
+          <div class="chips">
+            <button type="button" class="chip quiz-chip" data-q="1" data-choice="0" aria-pressed="false">멘트·이벤트까지 진심 기획</button>
+            <button type="button" class="chip quiz-chip" data-q="1" data-choice="1" aria-pressed="false">티켓팅·현장 열정 풀액셀</button>
+            <button type="button" class="chip quiz-chip" data-q="1" data-choice="2" aria-pressed="false">안방 1열 과몰입 응원</button>
+          </div>
+        </div>
+
+        <div class="quiz-q" role="group" aria-labelledby="q3-label">
+          <p class="q-label" id="q3-label"><span class="q-tag">Q3</span> 굿즈·덕질을 대하는 나는?</p>
+          <div class="chips">
+            <button type="button" class="chip quiz-chip" data-q="2" data-choice="0" aria-pressed="false">예쁘면 바로 장바구니</button>
+            <button type="button" class="chip quiz-chip" data-q="2" data-choice="1" aria-pressed="false">마음에 드는 것만 딱 픽</button>
+            <button type="button" class="chip quiz-chip" data-q="2" data-choice="2" aria-pressed="false">직접 만들고 기록 남기는 편</button>
+          </div>
+        </div>
+
+        <div class="quiz-result" id="quizResult" role="status" aria-live="polite">
+          <p class="qr-line" id="qrMain">✨ 테스트 결과: 세 질문에 모두 답하면 나의 덕질 유형과 상장이 짠! 하고 나타나요.</p>
+          <p class="qr-sub" id="qrSub" hidden></p>
+          <button type="button" class="qr-apply" id="qrApply" hidden>이 결과로 02·05 다시 채우기</button>
+        </div>
+      </div>
+
+      <div class="sub">
+        <label class="sub-label" for="f-type">카드에 적힌 유형 — 테스트 결과가 자동으로 들어가요. 직접 고치거나 써도 돼요</label>
+        <div class="chips" role="group" aria-label="덕질 유형 직접 고르기">
+          <button type="button" class="chip" data-key="type" data-value="⚡ 광속 떡밥 레이더형" aria-pressed="false">⚡ 광속 떡밥 레이더형</button>
+          <button type="button" class="chip" data-key="type" data-value="☀️ 현생힐링 행복충전형" aria-pressed="false">☀️ 현생힐링 행복충전형</button>
+          <button type="button" class="chip" data-key="type" data-value="🎨 금손 기록·창작형" aria-pressed="false">🎨 금손 기록·창작형</button>
+          <button type="button" class="chip" data-key="type" data-value="🎫 직관·현장 풀액셀형" aria-pressed="false">🎫 직관·현장 풀액셀형</button>
+          <button type="button" class="chip" data-key="type" data-value="🧸 아기자기 굿즈 수집형" aria-pressed="false">🧸 아기자기 굿즈 수집형</button>
+        </div>
+        <input class="hand" id="f-type" data-key="type" type="text" maxlength="24" inputmode="text" autocomplete="off" aria-label="덕질 유형 직접 쓰기" placeholder="직접 쓰기 — 예: ⚡ 광속 떡밥 레이더형">
+        <p class="hint">세 답이 모두 다르면 <b>Q2</b> 답을 기준으로 정해져요.</p>
+      </div>
+    </section>
+
+    <!-- 03 최애곡 -->
+    <section class="field" id="field-song" aria-labelledby="lbl-03">
+      <div class="field-head">
+        <span class="num" aria-hidden="true">03</span>
+        <h3 class="flabel" id="lbl-03">올해 제일 많이 들은 크래비티 곡</h3>
+      </div>
+      <input class="hand" id="f-song" data-key="song" type="text" maxlength="30" inputmode="text" autocomplete="off" aria-labelledby="lbl-03" placeholder="예: Wish Upon A Star">
+    </section>
+
+    <!-- 04 심장 뛴 1초 -->
+    <section class="field" id="field-moment" aria-labelledby="lbl-04">
+      <div class="field-head">
+        <span class="num" aria-hidden="true">04</span>
+        <h3 class="flabel" id="lbl-04">올해 심장 제일 크게 뛴 1초</h3>
+      </div>
+      <input class="hand" id="f-moment" data-key="moment" type="text" maxlength="40" inputmode="text" autocomplete="off" aria-labelledby="lbl-04" placeholder="가장 심장 뛰었던 순간을 적어주세요">
+    </section>
+
+    <!-- 05 덕질 상장 -->
+    <section class="field" id="field-award" aria-labelledby="lbl-05">
+      <div class="field-head">
+        <span class="num" aria-hidden="true">05</span>
+        <h3 class="flabel" id="lbl-05">올해 나에게 주는 덕질 상장</h3>
+      </div>
+      <div class="sub">
+        <span class="sub-label" id="lbl-award-val">테스트 결과에 맞는 상장이 자동으로 들어가요 — 직접 골라도 돼요</span>
+        <div class="chips" role="group" aria-labelledby="lbl-award-val">
+          <button type="button" class="chip" data-key="award" data-value="최우수 0.1초 알림사수상" aria-pressed="false">최우수 0.1초 알림사수상</button>
+          <button type="button" class="chip" data-key="award" data-value="최우수 현생병행·웃음충전상" aria-pressed="false">최우수 현생병행·웃음충전상</button>
+          <button type="button" class="chip" data-key="award" data-value="러비티 낭만기록·금손장인상" aria-pressed="false">러비티 낭만기록·금손장인상</button>
+          <button type="button" class="chip" data-key="award" data-value="최우수 열정직관·무한체력상" aria-pressed="false">최우수 열정직관·무한체력상</button>
+          <button type="button" class="chip" data-key="award" data-value="명예로운 장바구니·수집가상" aria-pressed="false">명예로운 장바구니·수집가상</button>
+        </div>
+        <input class="hand" id="f-award" data-key="award" type="text" maxlength="24" inputmode="text" autocomplete="off" aria-label="덕질 상장 직접 쓰기" placeholder="직접 쓰기 — 예: 최우수 0.1초 알림사수상">
+      </div>
+    </section>
+
+    <!-- 06 2027 소원 -->
+    <section class="field" id="field-wish" aria-labelledby="lbl-06">
+      <div class="field-head">
+        <span class="num" aria-hidden="true">06</span>
+        <h3 class="flabel" id="lbl-06">2027 크래비티랑 이루고 싶은 소원 한 줄</h3>
+      </div>
+      <input class="hand" id="f-wish" data-key="wish" type="text" maxlength="36" inputmode="text" autocomplete="off" aria-labelledby="lbl-06" placeholder="2027년 크래비티와 함께하고 싶은 소원!">
+    </section>
+  </main>
+</div>
+
+<div class="dock">
+  <p id="status" class="status" role="status" aria-live="polite"></p>
+  <div class="dock-row">
+    <button type="button" id="miniBtn" class="mini-wrap" aria-label="카드 미리보기 크게 보기">
+      <canvas id="mini" width="160" height="200" aria-hidden="true"></canvas>
+    </button>
+    <button type="button" id="save" class="save"><span aria-hidden="true">📸</span> 카드로 이미지 저장하기</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  'use strict';
+
+  /* ============================================================
+     State & storage — one localStorage key per field,
+     read on load, written only when the user taps or types.
+     ============================================================ */
+  var NS = 'luvity2026.';
+  var DEFAULTS = {
+    nickname: '',
+    favorite: '',
+    type: '',
+    moment: '',
+    song: 'Wish Upon A Star',
+    award: '',
+    wish: ''
+  };
+  var TEXT_KEYS = ['nickname','favorite','type','moment','song','award','wish'];
+
+  /* ============================================================
+     3-question mini quiz → 02 덕질 유형 & 05 덕질 상장
+     Question & choice labels live in the sheet above.
+     QUIZ_MAP[question][choice] is the type that choice points at;
+     the most-picked type wins, and when all three answers differ
+     the Q2 answer decides.
+     ============================================================ */
+  var TYPES = [
+    { id:'radar',   type:'⚡ 광속 떡밥 레이더형',   award:'최우수 0.1초 알림사수상' },
+    { id:'healing', type:'☀️ 현생힐링 행복충전형', award:'최우수 현생병행·웃음충전상' },
+    { id:'creator', type:'🎨 금손 기록·창작형',     award:'러비티 낭만기록·금손장인상' },
+    { id:'onsite',  type:'🎫 직관·현장 풀액셀형',   award:'최우수 열정직관·무한체력상' },
+    { id:'goods',   type:'🧸 아기자기 굿즈 수집형', award:'명예로운 장바구니·수집가상' }
+  ];
+  var QUIZ_MAP = [
+    ['radar', 'healing', 'goods'],
+    ['creator', 'onsite', 'healing'],
+    ['goods', 'radar', 'creator']
+  ];
+  function typeById(id){
+    for (var i = 0; i < TYPES.length; i++) if (TYPES[i].id === id) return TYPES[i];
+    return TYPES[0];
+  }
+  function computeQuiz(answers){
+    if (answers[0] === null || answers[1] === null || answers[2] === null) return null;
+    var picks = [], votes = {};
+    for (var i = 0; i < 3; i++){
+      var id = QUIZ_MAP[i][answers[i]];
+      picks.push(id);
+      votes[id] = (votes[id] || 0) + 1;
+    }
+    var bestN = 0;
+    TYPES.forEach(function(t){ if ((votes[t.id] || 0) > bestN) bestN = votes[t.id] || 0; });
+    var top = TYPES.filter(function(t){ return (votes[t.id] || 0) === bestN; });
+    return typeById(top.length > 1 ? picks[1] : top[0].id);
+  }
+  var state = Object.assign({}, DEFAULTS);
+  var mem = {};
+  var store = {
+    get: function(k){
+      try { return localStorage.getItem(NS + k); }
+      catch(e){ return Object.prototype.hasOwnProperty.call(mem, k) ? mem[k] : null; }
+    },
+    set: function(k, v){
+      try { localStorage.setItem(NS + k, v); }
+      catch(e){ mem[k] = v; }
+    }
+  };
+  TEXT_KEYS.forEach(function(k){
+    var v = store.get(k);
+    if (v !== null) state[k] = v;
+  });
+
+  /* ============================================================
+     Form wiring
+     ============================================================ */
+  function $(s, r){ return (r || document).querySelector(s); }
+  function $$(s, r){ return Array.prototype.slice.call((r || document).querySelectorAll(s)); }
+
+  var inputs = {};
+  $$('input.hand[data-key]').forEach(function(el){
+    var k = el.dataset.key;
+    inputs[k] = el;
+    el.value = state[k];
+  });
+
+  function saveField(k){ store.set(k, state[k]); }
+
+  function syncChips(key){
+    $$('.chip[data-key="' + key + '"]').forEach(function(btn){
+      var on = state[key] === btn.dataset.value;
+      btn.classList.toggle('on', on);
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  }
+  var FAV_MEMBERS = ['세림','앨런','정모','우빈','원진','민희','형준','태영','성민'];
+  function splitFav(v){
+    return String(v == null ? '' : v).split('·').map(function(t){ return t.trim(); }).filter(Boolean);
+  }
+  function isFavSelection(v){
+    var raw = String(v == null ? '' : v).trim();
+    if (!raw) return true;
+    if (raw === '올팬') return true;
+    var picked = splitFav(raw);
+    return picked.length > 0 && picked.every(function(t){ return FAV_MEMBERS.indexOf(t) !== -1; });
+  }
+  function syncFavChips(){
+    var raw = String(state.favorite == null ? '' : state.favorite).trim();
+    var picked = splitFav(raw);
+    var allFan = raw === '올팬';
+    $$('.chip[data-key="favorite"]').forEach(function(btn){
+      var val = btn.dataset.value;
+      var on = allFan ? val === '올팬' : (val !== '올팬' && picked.indexOf(val) !== -1);
+      btn.classList.toggle('on', on);
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  }
+  ['type','award'].forEach(syncChips);
+  syncFavChips();
+
+  /* ---------- quiz state: per-question keys, read on load, written only on tap ---------- */
+  var quiz = [null, null, null];
+  for (var qi = 0; qi < 3; qi++){
+    var savedAnswer = store.get('quiz' + (qi + 1));
+    if (savedAnswer !== null && /^[0-2]$/.test(savedAnswer)) quiz[qi] = parseInt(savedAnswer, 10);
+  }
+  function syncQuizChips(){
+    $$('.quiz-chip').forEach(function(btn){
+      var q = parseInt(btn.dataset.q, 10);
+      var on = quiz[q] !== null && quiz[q] === parseInt(btn.dataset.choice, 10);
+      btn.classList.toggle('on', on);
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  }
+  var qrMain = $('#qrMain'), qrSub = $('#qrSub'), qrApply = $('#qrApply');
+  function updateQuizResult(){
+    var res = computeQuiz(quiz);
+    if (res){
+      qrMain.textContent = '✨ 테스트 결과: ' + res.type;
+      qrSub.textContent = '🏆 올해 나에게 주는 덕질 상장: ' + res.award;
+      qrSub.hidden = false;
+      var differs = state.type !== res.type || state.award !== res.award;
+      qrApply.hidden = !differs;
+    } else {
+      var answered = 0, left = [];
+      for (var i = 0; i < 3; i++){
+        if (quiz[i] === null) left.push('Q' + (i + 1));
+        else answered++;
+      }
+      qrMain.textContent = answered === 0
+        ? '✨ 테스트 결과: 세 질문에 모두 답하면 나의 덕질 유형과 상장이 짠! 하고 나타나요.'
+        : '✨ 테스트 결과: ' + left.join('·') + '에 답하면 바로 나와요! (' + answered + '/3)';
+      qrSub.hidden = true;
+      qrApply.hidden = true;
+    }
+  }
+  function applyQuizResult(res){
+    state.type = res.type;
+    state.award = res.award;
+    if (inputs.type) inputs.type.value = state.type;
+    if (inputs.award) inputs.award.value = state.award;
+    saveField('type');
+    saveField('award');
+    syncChips('type');
+    syncChips('award');
+  }
+  syncQuizChips();
+  updateQuizResult();
+
+  $$('.quiz-chip').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var q = parseInt(btn.dataset.q, 10);
+      var c = parseInt(btn.dataset.choice, 10);
+      quiz[q] = c;
+      store.set('quiz' + (q + 1), String(c));
+      syncQuizChips();
+      var res = computeQuiz(quiz);
+      if (res) applyQuizResult(res);
+      updateQuizResult();
+      render();
+    });
+  });
+  qrApply.addEventListener('click', function(){
+    var res = computeQuiz(quiz);
+    if (!res) return;
+    applyQuizResult(res);
+    updateQuizResult();
+    render();
+  });
+
+  $$('input.hand[data-key]').forEach(function(el){
+    el.addEventListener('input', function(){
+      var k = el.dataset.key;
+      state[k] = el.value;
+      saveField(k);
+      if (k === 'type' || k === 'award'){ syncChips(k); updateQuizResult(); }
+      if (k === 'favorite') syncFavChips();
+      render();
+    });
+  });
+
+  $$('.chip[data-key]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var k = btn.dataset.key;
+      if (k === 'favorite'){
+        var val = btn.dataset.value;
+        var raw = String(state.favorite == null ? '' : state.favorite).trim();
+        var picked = splitFav(raw);
+        if (val === '올팬'){
+          state.favorite = raw === '올팬' ? '' : '올팬';
+        } else if (raw === '올팬' || !isFavSelection(raw)){
+          state.favorite = val;
+        } else {
+          var at = picked.indexOf(val);
+          if (at === -1) picked.push(val);
+          else picked.splice(at, 1);
+          state.favorite = picked.join(' · ');
+        }
+      } else {
+        state[k] = btn.dataset.value;
+      }
+      if (inputs[k]) inputs[k].value = state[k];
+      saveField(k);
+      if (k === 'favorite') syncFavChips();
+      else syncChips(k);
+      if (k === 'type' || k === 'award') updateQuizResult();
+      render();
+    });
+  });
+
+  /* ============================================================
+     Canvas drawing — 1080 x 1350 PNG, the same drawing shown
+     in the live preview and exported by the save button.
+     ============================================================ */
+  var CW = 1080, CH = 1350;
+  var card = $('#card'), ctx = card.getContext('2d');
+  var mini = $('#mini'), mctx = mini.getContext('2d');
+
+  var C = {
+    skyTop:'#A5BDD4', skyMid:'#99B3CC', skyBot:'#8CA8C4',
+    dusty:'#8CA8C4', dustyDeep:'#5E82A6', dustySoft:'#C9D8E8',
+    paper:'#F7F5F0', paperHi:'#FFFDF8',
+    navy:'#2B466B', ink:'#385780', inkDeep:'#2B466B',
+    sky:'#A5BDD4', skyDeep:'#557A9E',
+    box:'#F7F5F0', boxLine:'rgba(140,168,196,.55)',
+    empty:'#4F6785'
+  };
+  var AREA = { x: 92, w: 896, top: 278, bottom: 1178 };
+  AREA.h = AREA.bottom - AREA.top;
+
+  var ROWS = [
+    { boxes:[ { kind:'identity', num:'01', label:'닉네임 & 올해의 최애' } ] },
+    { boxes:[ { kind:'text', key:'type', num:'02', label:'2026 나의 덕질 유형' },
+               { kind:'text', key:'song', num:'03', label:'올해 제일 많이 들은 크래비티 곡' } ] },
+    { boxes:[ { kind:'text', key:'moment', num:'04', label:'올해 심장 제일 크게 뛴 1초' } ] },
+    { boxes:[ { kind:'text', key:'award', num:'05', label:'올해 나에게 주는 덕질 상장' } ] },
+    { boxes:[ { kind:'text', key:'wish', num:'06', label:'2027 크래비티랑 이루고 싶은 소원 한 줄' } ] }
+  ];
+
+  /* ---------- small drawing helpers ---------- */
+  function rrPath(c, x, y, w, h, r){
+    r = Math.min(r, w/2, h/2);
+    c.moveTo(x + r, y);
+    c.arcTo(x + w, y, x + w, y + h, r);
+    c.arcTo(x + w, y + h, x, y + h, r);
+    c.arcTo(x, y + h, x, y, r);
+    c.arcTo(x, y, x + w, y, r);
+    c.closePath();
+  }
+  function rr(c, x, y, w, h, r){
+    c.beginPath();
+    rrPath(c, x, y, w, h, r);
+  }
+  function mulberry32(a){
+    return function(){
+      a |= 0; a = a + 0x6D2B79F5 | 0;
+      var t = Math.imul(a ^ a >>> 15, 1 | a);
+      t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t;
+      return ((t ^ t >>> 14) >>> 0) / 4294967296;
+    };
+  }
+  function star4(c, cx, cy, r, color, rot){
+    rot = rot || 0;
+    c.save();
+    c.translate(cx, cy); c.rotate(rot);
+    c.fillStyle = color;
+    c.beginPath();
+    for (var i = 0; i < 8; i++){
+      var a = i * Math.PI / 4;
+      var rad = (i % 2 === 0) ? r : r * 0.27;
+      var x = Math.cos(a) * rad, y = Math.sin(a) * rad;
+      if (i === 0) c.moveTo(x, y); else c.lineTo(x, y);
+    }
+    c.closePath(); c.fill();
+    c.restore();
+  }
+  function star5(c, cx, cy, r, color, rot, inner){
+    rot = rot || 0; inner = inner || 0.46;
+    c.save();
+    c.translate(cx, cy); c.rotate(rot);
+    c.fillStyle = color;
+    c.beginPath();
+    for (var i = 0; i < 10; i++){
+      var a = -Math.PI / 2 + i * Math.PI / 5;
+      var rad = (i % 2 === 0) ? r : r * inner;
+      var x = Math.cos(a) * rad, y = Math.sin(a) * rad;
+      if (i === 0) c.moveTo(x, y); else c.lineTo(x, y);
+    }
+    c.closePath(); c.fill();
+    c.restore();
+  }
+  function paperStar(c, cx, cy, r, color, rot){
+    c.save();
+    c.shadowColor = 'rgba(43,70,107,.16)';
+    c.shadowBlur = 5; c.shadowOffsetY = 2;
+    star5(c, cx, cy, r, color, rot);
+    c.restore();
+  }
+  function heart(c, cx, cy, s, color){
+    c.save();
+    c.translate(cx, cy);
+    c.fillStyle = color;
+    c.beginPath();
+    c.moveTo(0, s);
+    c.bezierCurveTo(-s * 1.5, -s * 0.3, -s * 0.6, -s * 1.4, 0, -s * 0.45);
+    c.bezierCurveTo(s * 0.6, -s * 1.4, s * 1.5, -s * 0.3, 0, s);
+    c.closePath(); c.fill();
+    c.restore();
+  }
+  function snowflake(c, cx, cy, r, color, lw){
+    c.save();
+    c.strokeStyle = color; c.lineWidth = lw; c.lineCap = 'round'; c.lineJoin = 'round';
+    c.beginPath();
+    for (var i = 0; i < 6; i++){
+      var a = i * Math.PI / 3;
+      var dx = Math.cos(a), dy = Math.sin(a);
+      c.moveTo(cx, cy); c.lineTo(cx + dx * r, cy + dy * r);
+      var bx = cx + dx * r * 0.62, by = cy + dy * r * 0.62;
+      var bx2 = cx + dx * r * 0.34, by2 = cy + dy * r * 0.34;
+      for (var s = -1; s <= 1; s += 2){
+        var a2 = a + s * Math.PI / 3;
+        c.moveTo(bx, by); c.lineTo(bx + Math.cos(a2) * r * 0.26, by + Math.sin(a2) * r * 0.26);
+        c.moveTo(bx2, by2); c.lineTo(bx2 + Math.cos(a2) * r * 0.18, by2 + Math.sin(a2) * r * 0.18);
+      }
+    }
+    c.stroke();
+    c.restore();
+  }
+  function wrapText(c, text, maxW){
+    text = String(text == null ? '' : text).replace(/\s+/g, ' ').trim();
+    if (!text) return [''];
+    var words = text.split(' ');
+    var lines = [], cur = '';
+    for (var w = 0; w < words.length; w++){
+      var word = words[w];
+      var trial = cur ? cur + ' ' + word : word;
+      if (c.measureText(trial).width <= maxW){ cur = trial; continue; }
+      if (cur){ lines.push(cur); cur = ''; }
+      if (c.measureText(word).width <= maxW){ cur = word; continue; }
+      var chunk = '';
+      for (var i = 0; i < word.length; i++){
+        var ch = word[i];
+        if (chunk && c.measureText(chunk + ch).width > maxW){ lines.push(chunk); chunk = ch; }
+        else chunk += ch;
+      }
+      cur = chunk;
+    }
+    if (cur) lines.push(cur);
+    return lines;
+  }
+
+  /* ---------- stamp badge (cached offscreen, perforated) ---------- */
+  var stampCache = null;
+  function getStamp(){
+    if (stampCache) return stampCache;
+    var w = 158, h = 198, pad = 14;
+    var cv = document.createElement('canvas');
+    cv.width = w + pad * 2; cv.height = h + pad * 2;
+    var c = cv.getContext('2d');
+    c.translate(pad, pad);
+    // stamp paper
+    rr(c, 0, 0, w, h, 12); c.fillStyle = C.paper; c.fill();
+    // perforation holes: erase along all four edges
+    c.globalCompositeOperation = 'destination-out';
+    var r = 5.2, step = 15.4, t;
+    for (t = step * 0.65; t < w - 4; t += step){
+      c.beginPath(); c.arc(t, 0, r, 0, Math.PI * 2); c.fill();
+      c.beginPath(); c.arc(t, h, r, 0, Math.PI * 2); c.fill();
+    }
+    for (t = step * 0.65; t < h - 4; t += step){
+      c.beginPath(); c.arc(0, t, r, 0, Math.PI * 2); c.fill();
+      c.beginPath(); c.arc(w, t, r, 0, Math.PI * 2); c.fill();
+    }
+    c.globalCompositeOperation = 'source-over';
+    // inner sky panel
+    var m = 11;
+    rr(c, m, m, w - m * 2, h - m * 2, 6);
+    var g = c.createLinearGradient(0, m, 0, h - m);
+    g.addColorStop(0, '#385780'); g.addColorStop(1, '#2B466B');
+    c.fillStyle = g; c.fill();
+    c.strokeStyle = 'rgba(247,245,240,.55)'; c.lineWidth = 2; c.stroke();
+    rr(c, m + 4.5, m + 4.5, w - (m + 4.5) * 2, h - (m + 4.5) * 2, 4);
+    c.setLineDash([1.5, 5]); c.lineWidth = 1.6; c.strokeStyle = 'rgba(247,245,240,.75)'; c.stroke(); c.setLineDash([]);
+    // big snowflake
+    snowflake(c, w / 2, 70, 31, C.paper, 4);
+    // sparkles
+    star4(c, 32, 36, 8, C.paper);
+    star4(c, w - 31, 44, 6, C.paper);
+    star4(c, w - 30, 108, 5, 'rgba(247,245,240,.85)');
+    star4(c, 30, 102, 5, 'rgba(247,245,240,.85)');
+    // lettering
+    c.fillStyle = C.paper; c.textAlign = 'center'; c.textBaseline = 'middle';
+    c.font = '400 30px Jua, Pretendard, sans-serif';
+    c.fillText('LUVITY', w / 2, 127);
+    c.font = '800 16px Pretendard, sans-serif';
+    c.fillText('2 0 2 6', w / 2, 152);
+    heart(c, w / 2, 171, 6.5, C.paper);
+    stampCache = cv;
+    return cv;
+  }
+  function drawStamp(c){
+    var s = getStamp();
+    c.save();
+    c.translate(925, 152);
+    c.rotate(-0.08);
+    c.save();
+    c.shadowColor = 'rgba(43,70,107,.28)';
+    c.shadowBlur = 18; c.shadowOffsetY = 9;
+    c.drawImage(s, -s.width / 2, -s.height / 2);
+    c.restore();
+    c.restore();
+  }
+
+  /* ---------- background: dusty winter sky, snowy grain, paper-cut stars ---------- */
+  function drawBackground(c){
+    var bg = c.createLinearGradient(0, 0, 0, CH);
+    bg.addColorStop(0, C.skyTop);
+    bg.addColorStop(.46, C.skyMid);
+    bg.addColorStop(1, C.skyBot);
+    c.fillStyle = bg; c.fillRect(0, 0, CW, CH);
+
+    // soft watercolor snow clouds
+    var clouds = [
+      [120, 90, 360, 0.12, '255,255,255'],
+      [940, 250, 310, 0.10, '247,245,240'],
+      [170, 700, 390, 0.055, '43,70,107'],
+      [900, 1040, 350, 0.11, '247,245,240'],
+      [490, 1330, 430, 0.09, '255,255,255'],
+      [40, 1230, 250, 0.05, '43,70,107']
+    ];
+    clouds.forEach(function(p){
+      var g = c.createRadialGradient(p[0], p[1], 0, p[0], p[1], p[2]);
+      g.addColorStop(0, 'rgba(' + p[4] + ',' + p[3] + ')');
+      g.addColorStop(1, 'rgba(' + p[4] + ',0)');
+      c.fillStyle = g;
+      c.beginPath(); c.arc(p[0], p[1], p[2], 0, Math.PI * 2); c.fill();
+    });
+
+    // gentle snowy paper grain
+    var rnd = mulberry32(20261225);
+    for (var i = 0; i < 1700; i++){
+      var gx = rnd() * CW, gy = rnd() * CH, gr = 0.4 + rnd() * 1.7;
+      if (rnd() < .8){
+        c.fillStyle = 'rgba(255,255,255,' + (0.05 + rnd() * 0.19).toFixed(3) + ')';
+      } else {
+        c.fillStyle = 'rgba(43,70,107,' + (0.025 + rnd() * 0.045).toFixed(3) + ')';
+      }
+      c.beginPath(); c.arc(gx, gy, gr, 0, Math.PI * 2); c.fill();
+    }
+
+    // scattered white paper-cut 5-point stars
+    var stars = [
+      [54, 84, 32, .18], [1032, 76, 27, .42], [1034, 338, 26, .2],
+      [50, 548, 30, .46], [1033, 804, 30, .32], [48, 1034, 24, .55],
+      [62, 1258, 36, .22], [1024, 1292, 25, .5], [735, 1270, 20, .36],
+      [362, 1308, 18, .1], [888, 58, 18, .4], [40, 1230, 13, .2]
+    ];
+    stars.forEach(function(s){
+      paperStar(c, s[0], s[1], s[2], 'rgba(247,245,240,.9)', s[3]);
+    });
+
+    // tiny 4-point sparkles
+    var sparkles = [
+      [96, 38, 8], [300, 26, 5], [672, 42, 6], [724, 86, 4], [1014, 182, 7],
+      [1046, 472, 6], [28, 420, 7], [1042, 642, 5], [30, 852, 8], [1048, 958, 6],
+      [100, 1170, 6], [590, 1328, 5], [824, 1190, 6], [1002, 1206, 5], [466, 40, 4], [918, 1300, 4]
+    ];
+    sparkles.forEach(function(s){
+      star4(c, s[0], s[1], s[2], 'rgba(247,245,240,.88)', s[0] * .01);
+    });
+  }
+
+  /* ---------- header: perforated cream label strip ---------- */
+  var headerPaper = null;
+  function getHeaderPaper(){
+    if (headerPaper) return headerPaper;
+    var pw = CW - 172, ph = 164, pad = 18;
+    var cv = document.createElement('canvas');
+    cv.width = pw + pad * 2; cv.height = ph + pad * 2;
+    var c = cv.getContext('2d');
+    c.translate(pad, pad);
+    c.fillStyle = C.paper;
+    rr(c, 0, 0, pw, ph, 10); c.fill();
+    // stamp-perforation notches along every edge
+    c.globalCompositeOperation = 'destination-out';
+    var r = 4.8, step = 16.5, t;
+    for (t = step * .5; t < pw - 3; t += step){
+      c.beginPath(); c.arc(t, 0, r, 0, Math.PI * 2); c.fill();
+      c.beginPath(); c.arc(t, ph, r, 0, Math.PI * 2); c.fill();
+    }
+    for (t = step * .5; t < ph - 3; t += step){
+      c.beginPath(); c.arc(0, t, r, 0, Math.PI * 2); c.fill();
+      c.beginPath(); c.arc(pw, t, r, 0, Math.PI * 2); c.fill();
+    }
+    c.globalCompositeOperation = 'source-over';
+    rr(c, 6, 6, pw - 12, ph - 12, 6);
+    c.strokeStyle = 'rgba(140,168,196,.3)'; c.lineWidth = 1.5; c.stroke();
+    headerPaper = cv;
+    return cv;
+  }
+  function drawHeader(c){
+    var px = 86, py = 76, pw = CW - 172, ph = 164;
+    var paper = getHeaderPaper();
+    c.save();
+    c.shadowColor = 'rgba(43,70,107,.26)'; c.shadowBlur = 22; c.shadowOffsetY = 9;
+    c.drawImage(paper, px - 18, py - 18);
+    c.restore();
+    // title, auto-fit
+    var title = '2026 LUVITY CARD';
+    var fs = 82, maxTW = 640;
+    c.textAlign = 'left'; c.textBaseline = 'middle';
+    c.font = '400 ' + fs + 'px Jua, Pretendard, sans-serif';
+    while (c.measureText(title).width > maxTW && fs > 46){
+      fs -= 2;
+      c.font = '400 ' + fs + 'px Jua, Pretendard, sans-serif';
+    }
+    var tw = c.measureText(title).width;
+    c.fillStyle = C.navy;
+    c.fillText(title, 124, 144);
+    star4(c, 124 + tw + 24, 116, 16, C.dustyDeep);
+    star4(c, 124 + tw + 46, 150, 7, C.navy);
+    // subtitle
+    c.font = '700 28px Hahmlet, Pretendard, sans-serif';
+    c.fillStyle = C.ink;
+    c.fillText('크래비티와 함께한 나의 2026 덕질 결산', 126, 204);
+  }
+
+  /* ---------- body layout ---------- */
+  function valFor(key, s){
+    var v = String(s[key] == null ? '' : s[key]).trim();
+    return v ? { text: v } : { text: '아직 비어 있어요', empty: true };
+  }
+
+  function layoutAt(c, s, k){
+    var gap = Math.round(16 * k);
+    var colGap = 14;
+    var total = 0;
+    var rows = ROWS.map(function(row){
+      var n = row.boxes.length;
+      var bw = n === 1 ? AREA.w : (AREA.w - colGap) / 2;
+      var boxes = row.boxes.map(function(spec){
+        var px = n === 1 ? 30 : 22;
+        var innerW = bw - px * 2;
+        var labelSize = Math.round((n === 1 ? 28 : 23) * k);
+        var labelLH = Math.round(labelSize * 1.32);
+        c.font = '700 ' + labelSize + 'px Pretendard, sans-serif';
+        var labelLines = wrapText(c, spec.label, innerW - 46);
+        var labelBoxH = Math.max(34, labelLines.length * labelLH);
+        var box = {
+          spec: spec, px: px, innerW: innerW,
+          labelSize: labelSize, labelLH: labelLH, labelLines: labelLines, labelBoxH: labelBoxH
+        };
+        if (spec.kind === 'identity'){
+          var nickSize = Math.round(58 * k);
+          var nickLH = Math.round(nickSize * 1.14);
+          var nickRaw = String(s.nickname == null ? '' : s.nickname).trim();
+          c.font = '700 ' + nickSize + 'px Gaegu, Pretendard, sans-serif';
+          var nickLines = wrapText(c, nickRaw || '아직 비어 있어요', innerW);
+          var firstLineW = c.measureText(nickLines[0]).width;
+          var pillFontSize = Math.round(28 * k);
+          var pillH = Math.round(50 * k);
+          var pillPad = Math.round(16 * k);
+          var starR = Math.round(10 * k);
+          var gapStar = Math.round(8 * k);
+          var favRaw = String(s.favorite == null ? '' : s.favorite).trim();
+          var favText = favRaw || '최애를 골라보세요';
+          c.font = '800 ' + pillFontSize + 'px Pretendard, sans-serif';
+          var tw = c.measureText(favText).width;
+          var pillChrome = pillPad + starR * 2 + gapStar + pillPad;
+          var minPillFont = Math.round(16 * k);
+          while (pillChrome + tw > innerW && pillFontSize > minPillFont){
+            pillFontSize -= 1;
+            c.font = '800 ' + pillFontSize + 'px Pretendard, sans-serif';
+            tw = c.measureText(favText).width;
+          }
+          var pillW = pillChrome + tw;
+          var gapInline = Math.round(18 * k);
+          var inline = nickLines.length === 1 && (firstLineW + gapInline + pillW <= innerW);
+          var stackGap = Math.round(10 * k);
+          var valueH = inline
+            ? Math.max(nickLH, pillH)
+            : nickLines.length * nickLH + stackGap + pillH;
+          box.value = {
+            kind: 'identity',
+            nickSize: nickSize, nickLH: nickLH, nickLines: nickLines, nickEmpty: !nickRaw,
+            favText: favText, favEmpty: !favRaw,
+            pillFontSize: pillFontSize, pillH: pillH, pillPad: pillPad,
+            starR: starR, gapStar: gapStar, pillW: pillW,
+            inline: inline, firstLineW: firstLineW, gapInline: gapInline, stackGap: stackGap,
+            valueH: valueH
+          };
+        } else {
+          var isFull = n === 1;
+          var valSize = Math.round((isFull ? 50 : 44) * k);
+          var lineH = Math.round(valSize * 1.2);
+          var v = valFor(spec.key, s);
+          c.font = '700 ' + valSize + 'px Gaegu, Pretendard, sans-serif';
+          var lines = wrapText(c, v.text, innerW);
+          box.value = {
+            kind: 'text', valSize: valSize, lineH: lineH, lines: lines,
+            empty: !!v.empty, hidden: !!v.hidden, valueH: lines.length * lineH
+          };
+        }
+        box.h = 16 + box.labelBoxH + 8 + box.value.valueH + 16;
+        return box;
+      });
+      var rowH = boxes.reduce(function(m, b){ return Math.max(m, b.h); }, 0);
+      boxes.forEach(function(b){ b.rowH = rowH; });
+      total += rowH;
+      return { boxes: boxes, rowH: rowH, bw: bw };
+    });
+    total += gap * (rows.length - 1);
+    return { rows: rows, gap: gap, total: total, k: k };
+  }
+
+  function buildLayout(c, s){
+    var nGaps = ROWS.length - 1;
+    var ks = [1.12, 1.08, 1.04, 1, .96, .92, .88, .84, .8, .75, .7, .65, .6, .55, .5];
+    var L = null;
+    for (var i = 0; i < ks.length; i++){
+      L = layoutAt(c, s, ks[i]);
+      // keep room for open air between every row, not just the text
+      if (L.total + Math.round(34 * L.k) * nGaps <= AREA.h) return L;
+    }
+    return L;
+  }
+
+  function drawBox(c, b, x, y, w, h){
+    // crisp warm cream label strip on the dusty blue field
+    c.save();
+    c.shadowColor = 'rgba(43,70,107,.23)';
+    c.shadowBlur = 16; c.shadowOffsetY = 7;
+    rr(c, x, y, w, h, 16);
+    c.fillStyle = C.box; c.fill();
+    c.restore();
+    rr(c, x + 1, y + 1, w - 2, h - 2, 15);
+    c.strokeStyle = 'rgba(255,255,255,.62)'; c.lineWidth = 1.5; c.stroke();
+    // number badge
+    var cx = x + b.px + 17, cy = y + 16 + 17;
+    c.beginPath(); c.arc(cx, cy, 17.5, 0, Math.PI * 2);
+    c.fillStyle = C.navy; c.fill();
+    c.fillStyle = C.paper;
+    c.font = '800 19px Pretendard, sans-serif';
+    c.textAlign = 'center'; c.textBaseline = 'middle';
+    c.fillText(b.spec.num, cx, cy + 1.5);
+    // label
+    c.textAlign = 'left'; c.fillStyle = C.ink;
+    c.font = '700 ' + b.labelSize + 'px Pretendard, sans-serif';
+    for (var i = 0; i < b.labelLines.length; i++){
+      c.fillText(b.labelLines[i], x + b.px + 46, y + 16 + b.labelLH / 2 + i * b.labelLH);
+    }
+    // value
+    var v = b.value;
+    var vx = x + b.px;
+    var vTop = y + 16 + b.labelBoxH + 8;
+    if (v.kind === 'identity'){
+      c.font = '700 ' + v.nickSize + 'px Gaegu, Pretendard, sans-serif';
+      c.fillStyle = v.nickEmpty ? C.empty : C.navy;
+      c.textAlign = 'left'; c.textBaseline = 'middle';
+      for (var j = 0; j < v.nickLines.length; j++){
+        c.fillText(v.nickLines[j], vx, vTop + v.nickLH * j + v.nickLH / 2);
+      }
+      var pillX, pillCY;
+      if (v.inline){
+        pillX = vx + v.firstLineW + v.gapInline;
+        pillCY = vTop + v.nickLH / 2;
+      } else {
+        pillX = vx;
+        pillCY = vTop + v.nickLines.length * v.nickLH + v.stackGap + v.pillH / 2;
+      }
+      var pillY = pillCY - v.pillH / 2;
+      rr(c, pillX, pillY, v.pillW, v.pillH, v.pillH / 2);
+      c.fillStyle = v.favEmpty ? '#DCE5EE' : C.skyTop; c.fill();
+      c.lineWidth = 2; c.strokeStyle = 'rgba(43,70,107,.38)'; c.stroke();
+      star4(c, pillX + v.pillPad + v.starR, pillCY, v.starR, v.favEmpty ? 'rgba(43,70,107,.45)' : C.navy);
+      c.font = '800 ' + v.pillFontSize + 'px Pretendard, sans-serif';
+      c.fillStyle = v.favEmpty ? C.empty : C.navy;
+      c.textAlign = 'left'; c.textBaseline = 'middle';
+      c.fillText(v.favText, pillX + v.pillPad + v.starR * 2 + v.gapStar, pillCY + 1);
+    } else {
+      c.font = '700 ' + v.valSize + 'px Gaegu, Pretendard, sans-serif';
+      c.fillStyle = v.empty ? C.empty : C.navy;
+      c.textAlign = 'left'; c.textBaseline = 'middle';
+      for (var q = 0; q < v.lines.length; q++){
+        c.fillText(v.lines[q], vx, vTop + v.lineH * q + v.lineH / 2);
+      }
+    }
+  }
+
+  /* ---------- footer & postmark seal ---------- */
+  function footerStrip(c, text, x, y, h, font, color, icon){
+    c.font = font;
+    var tw = c.measureText(text).width;
+    var padL = icon ? 44 : 18;
+    var w = padL + tw + 18;
+    c.save();
+    c.shadowColor = 'rgba(43,70,107,.22)'; c.shadowBlur = 12; c.shadowOffsetY = 5;
+    rr(c, x, y, w, h, 5);
+    c.fillStyle = C.paper; c.fill();
+    c.restore();
+    if (icon === 'star') star5(c, x + 22, y + h / 2, 9, C.dustyDeep, -.12);
+    else if (icon === 'heart') heart(c, x + 23, y + h / 2 + 1, 7, C.dustyDeep);
+    c.fillStyle = color; c.font = font; c.textAlign = 'left'; c.textBaseline = 'middle';
+    c.fillText(text, x + padL, y + h / 2 + 1);
+    return w;
+  }
+  function drawFooter(c){
+    footerStrip(c, '2026, 나의 덕질 기록', 92, 1194, 52, '700 29px Hahmlet, Pretendard, sans-serif', C.navy, 'star');
+    footerStrip(c, 'LUVITY CARD · 2026 WINTER', 92, 1254, 40, '700 20px Pretendard, sans-serif', C.ink, 'heart');
+    // faint winter bits near the seal
+    snowflake(c, 792, 1244, 30, 'rgba(247,245,240,.5)', 3.2);
+    star4(c, 848, 1213, 8, 'rgba(247,245,240,.85)');
+    // round postmark seal
+    var sx = 944, sy = 1238;
+    c.save();
+    c.shadowColor = 'rgba(43,70,107,.24)'; c.shadowBlur = 14; c.shadowOffsetY = 5;
+    c.beginPath(); c.arc(sx, sy, 46, 0, Math.PI * 2);
+    c.fillStyle = C.paper; c.fill();
+    c.restore();
+    c.strokeStyle = 'rgba(43,70,107,.68)'; c.lineWidth = 2.5;
+    c.beginPath(); c.arc(sx, sy, 46, 0, Math.PI * 2); c.stroke();
+    c.setLineDash([3, 5]); c.lineWidth = 2;
+    c.beginPath(); c.arc(sx, sy, 39, 0, Math.PI * 2); c.stroke();
+    c.setLineDash([]);
+    star4(c, sx, sy - 13, 12, C.dustyDeep);
+    c.fillStyle = C.navy; c.textAlign = 'center'; c.textBaseline = 'middle';
+    c.font = '400 20px Jua, Pretendard, sans-serif';
+    c.fillText('LUVITY', sx, sy + 9);
+    c.font = '800 13px Pretendard, sans-serif';
+    c.fillText('2026', sx, sy + 26);
+  }
+
+  /* ---------- full card render ---------- */
+  function drawCard(s){
+    var c = ctx;
+    c.save();
+    c.clearRect(0, 0, CW, CH);
+
+    drawBackground(c);
+    drawHeader(c);
+    drawStamp(c);
+
+    // body rows
+    var L = buildLayout(c, s);
+    var nGaps = L.rows.length - 1;
+    var leftover = Math.max(0, AREA.h - L.total);
+    var margin = Math.min(Math.floor(leftover / 2), Math.round(20 * L.k));
+    var gapExtra = nGaps > 0 ? Math.max(0, Math.min(Math.floor((leftover - margin * 2) / nGaps), Math.round(46 * L.k))) : 0;
+    var remains = leftover - gapExtra * nGaps - margin * 2;
+    var y = AREA.top + margin + Math.floor(remains / 2);
+    for (var r = 0; r < L.rows.length; r++){
+      var row = L.rows[r];
+      var bx = AREA.x;
+      for (var b = 0; b < row.boxes.length; b++){
+        var box = row.boxes[b];
+        drawBox(c, box, bx, y, row.bw, row.rowH);
+        bx += row.bw + 14;
+      }
+      y += row.rowH + L.gap + gapExtra;
+    }
+
+    drawFooter(c);
+    c.restore();
+
+    // accessible summary
+    function show(v, fallback){ v = String(v == null ? '' : v).trim(); return v || fallback; }
+    var summary = '2026 러비티 결산 카드 미리보기. '
+      + '닉네임 ' + show(s.nickname, '비어 있음') + ', 올해의 최애 ' + show(s.favorite, '비어 있음') + '. '
+      + '2026 나의 덕질 유형 ' + show(s.type, '비어 있음') + '. '
+      + '올해 제일 많이 들은 크래비티 곡 ' + show(s.song, '비어 있음') + '. '
+      + '올해 심장 제일 크게 뛴 1초 ' + show(s.moment, '비어 있음') + '. '
+      + '올해 나에게 주는 덕질 상장 ' + show(s.award, '비어 있음') + '. '
+      + '2027 크래비티랑 이루고 싶은 소원 ' + show(s.wish, '비어 있음') + '.';
+    card.setAttribute('aria-label', summary);
+
+    // live mini preview in the dock
+    mctx.clearRect(0, 0, mini.width, mini.height);
+    mctx.drawImage(card, 0, 0, mini.width, mini.height);
+  }
+
+  /* ---------- render scheduling ---------- */
+  var rafId = 0;
+  function render(){
+    if (rafId) return;
+    rafId = requestAnimationFrame(function(){
+      rafId = 0;
+      drawCard(state);
+    });
+  }
+  drawCard(state);
+
+  /* ---------- web fonts (CDN links in <head>) → redraw once loaded ---------- */
+  function redrawWhenFontsReady(){
+    if (!document.fonts || !document.fonts.load) return;
+    var specs = ['400 30px Jua', '700 28px Hahmlet', '700 50px Gaegu', '800 20px Pretendard'];
+    var waits = specs.map(function(f){
+      try { return document.fonts.load(f, '가나다ABC'); } catch(e){ return Promise.resolve(); }
+    });
+    Promise.all(waits).then(function(){ render(); }, function(){});
+    if (document.fonts.ready) document.fonts.ready.then(function(){ render(); });
+  }
+  redrawWhenFontsReady();
+  window.addEventListener('load', function(){ redrawWhenFontsReady(); });
+
+  /* ============================================================
+     Save as PNG — draws on the same canvas and downloads
+     2026-luvity-card.png, with an inline status message.
+     ============================================================ */
+  var saveBtn = $('#save');
+  var statusEl = $('#status');
+  var statusTimer = 0;
+  function setStatus(msg){
+    statusEl.textContent = msg;
+    statusEl.classList.add('show');
+    clearTimeout(statusTimer);
+    statusTimer = setTimeout(function(){
+      statusEl.classList.remove('show');
+    }, 12000);
+  }
+  saveBtn.addEventListener('click', function(){
+    try {
+      // make sure the canvas holds the very latest state
+      if (rafId){ cancelAnimationFrame(rafId); rafId = 0; }
+      drawCard(state);
+      var url = card.toDataURL('image/png');
+      var a = document.createElement('a');
+      a.href = url;
+      a.download = '2026-luvity-card.png';
+      a.rel = 'noopener';
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      setStatus('✅ 2026-luvity-card.png 저장을 시작했어요! 저장·공유 창이 뜨면 이미지로 저장해 X에 올려 보세요.');
+    } catch (err) {
+      setStatus('⚠️ 이미지 저장이 잘 안 됐어요. 잠시 후 다시 한 번 눌러 주세요.');
+    }
+  });
+
+  // mini preview -> jump back up to the full card
+  $('#miniBtn').addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
